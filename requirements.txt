@@ -1,6 +1,6 @@
-numpy
+numpy == 2.21.0
 scikit-learn
 pandas
 matplotlib
 seaborn
-joblib
+joblibgit 

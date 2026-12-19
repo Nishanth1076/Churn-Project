@@ -1,4 +1,4 @@
-#Churn Prediction
+# Churn Prediction on Using Iranian Telecom Dataset
 
 The objective of this project is to predict customer who are likely to churn using Machine Learning.
 
